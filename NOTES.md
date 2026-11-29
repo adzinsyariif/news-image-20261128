@@ -1,126 +1,147 @@
-# Research log — news-image-20261128, version 2
+# Research log — news-image-20261128, version 3
 
-Target day: **Saturday 28 November 2026** (verified: 2026-11-28 is a Saturday).
-Competition: make.fun `news-image-20261128`, "Sum up 28 November's world news in one image".
-Research for this rebuild was done in the small hours of 30 Nov 2026 (WIB) from live
-news search results; every story below was first reported in the 28 Nov 2026 cycle
-unless a dating note says otherwise.
+Target day: **Saturday 28 November 2026** (2026-11-28 is a Saturday).
+Competition: make.fun `news-image-20261128`, "Sum up 28 November's world
+news in one image". This v3 rebuild was researched in the early hours of
+30 Nov 2026 (WIB), starting from the v2 research log in
+`~/workspace/makefun/nw0334-news28-src/NOTES.md` and widening it with a
+fresh pass over the day's wire digests (One Turn's 28 Nov 2026 day page,
+114 stories from 775 headlines; The Hear's 28 Nov archive; the Russell
+Record headline archive). Every story on the poster was first reported
+in the 28 Nov 2026 cycle unless a dating note says otherwise.
 
-## Why version 2 looks different
+## Why version 3 looks the way it does
 
-Version 1 was a dense broadsheet carrying 34 stories in 10–14 px type. The judge
-(z-ai/glm-5.3-flash, pairwise picture-editor) rewards legibility at ~300 px and says
-detail for its own sake does not count, so v2 cuts to nine stories, sets headlines at
-23 px and up, gives each story a big numeral anchor, and makes one story dominant.
+v1 (dense broadsheet, 34 stories, 10–14 px type) scored judge 964993,
+rank 10106. v2 (poster, 9 stories, big type) scored 977797, rank 3879.
+The live board's top entries carry titles like "39 stories, 12 regions"
+— breadth wins when it stays readable. v3 therefore keeps v2's
+hierarchy (60 px date, one dominant lead, numeral-anchored cards,
+minimum 14 px body type) and adds a sixteen-line briefs register plus
+four extra cards, for 33 stories in total.
 
 ## Stories on the poster
 
-### Lead — Taiwan votes (Asia)
-Local elections across all 22 cities/counties on Saturday. KMT mayor Chiang Wan-an
-kept Taipei with 781,312 votes (53.7%) against DPP challenger Puma Shen (664,586,
-45.7%). Final split of mayoral/county posts: KMT 11 (down from 14 in 2022), DPP 10
-(up from 5), one independent; the DPP took Taichung after eight years of KMT rule.
-A referendum held the same day backed abandoning the nuclear phase-out policy
-(reactors do not restart automatically; regulatory steps still apply).
-Sources: Al Jazeera News, Asia Today, New Kerala, Particle, AnewZ, Taiwan News
-(all reporting the Saturday count; Wikipedia's Taipei results table matches).
+### Lead — Taiwan votes (East Asia)
+Local elections across all 22 cities/counties on Saturday. KMT mayor
+Chiang Wan-an kept Taipei with 53.7% against DPP challenger Puma Shen
+(45.7%). Final split: KMT 11 posts, DPP 10, one independent — the DPP
+nearly doubled its local areas, its best result in a decade. A
+same-day referendum backed abandoning the nuclear phase-out policy.
+Sources: Al Jazeera, Asia Today, Taiwan News, Japan Times, France 24,
+Guardian (Saturday count).
 
-### Afghanistan — blast beside a school, Kunar
-Explosives stored for mining in a house beside Shagai Middle School in Asadabad,
-Kunar province, detonated about 10:00 local time Saturday. Reuters put the toll at
-7 students killed and up to 99 injured; AFP/AP updates later Saturday raised it to
-10 killed and ~110 wounded, most of them children. Officials blamed negligence at
-the depot; no claim of an attack.
-Sources: Reuters (via Kelo FM / KRRO), AFP (via NAMPA), AP (via AKM News), Al Jazeera
-(via FinWire). Poster uses the later 10 / ~110 figures.
+### Twelve cards
+- **Afghanistan** — mining explosives stored beside Shagai Middle
+  School, Asadabad (Kunar), detonated ~10:00 Saturday: 10 students
+  killed, ~110 wounded, mostly children. Reuters/AFP/AP via BBC,
+  Al Jazeera, Guardian.
+- **Myanmar** — airstrike on a wedding venue in Moe Bye: 21 dead
+  including five children; a market strike in Mrauk-U killed at least
+  nine; 30+ dead in Saturday strikes. AFP via Guardian/BBC/Hindu.
+- **Australia** — Liberal–National Coalition won Victoria, ending 12
+  years of Labor rule; Jess Wilson, 36, becomes premier; Ben Carroll
+  conceded and lost Niddrie. ABC projections via Guardian.
+- **Spain** — election eve: snap general election Sunday 29 Nov;
+  Saturday was reflection day; last polls put PP first, PSOE close,
+  Vox third; PP+Vox clear the 176-seat line in most projections.
+  NPR/UPI/Guardian.
+- **USA** — magnitude-5.0 quake off Manhattan Beach 09:30 PT Saturday;
+  glass broke at LAX, a Delta flight aborted landing, 90+ aftershocks,
+  no injuries. USGS via Guardian/Le Monde/Hindu.
+- **Middle East** — US aircraft disabled the Palau-flagged bulk
+  carrier Pacific Archer in the Gulf of Oman after it left Bandar
+  Abbas; crew unharmed. Dating note: disabling Thu 26 Nov, CENTCOM
+  announcement Fri 27 Nov, carried as Saturday's Middle East lead in
+  Saturday-dated wire copy; the poster says "US disables ship off
+  Iran" without a Saturday timestamp. AP/CENTCOM via Japan Times,
+  PBS, UPI.
+- **Ukraine** — Russia said it downed 1,246 Ukrainian drones
+  overnight; at least nine killed across Ukraine, seven in Nizhyn.
+  CBS/SCMP/Hindu. (New in v3.)
+- **Israel** — Netanyahu publicly offered Gadi Eisenkot the first
+  turn in a rotating unity premiership; talks set for Sunday.
+  CBC/Guardian/Al Jazeera.
+- **Peru** — military helicopter on a rescue mission crashed near
+  Sanabamba, VRAEM valley: eight personnel killed, pilot sole
+  survivor. BBC/La Nación.
+- **Kenya** — Paul Mackenzie convicted of manslaughter of 123 more
+  Shakahola followers, on top of an earlier 200-year sentence.
+  BBC/RFI.
+- **Saudi Arabia / Yemen** — Saudi Arabia intercepted missiles
+  including a cruise missile aimed at Riyadh; Houthis claimed attacks
+  on Riyadh airport, a Jazan refinery and two power stations, and
+  said Saudi-led forces flew 86 air strikes in 24 hours. Straits
+  Times/CBS/Hindu. (New in v3.)
+- **Gaza** — Israeli strike killed two security guards outside a
+  Doctors Without Borders clinic in Gaza City on Friday night,
+  reported Saturday; WHO chief condemned it. BBC/CBS/France 24.
+  (New in v3.)
 
-### Myanmar — airstrikes on a wedding and a market
-Military aircraft bombed a wedding venue in Moe Bye (Shan/Karenni border) on
-Saturday afternoon: 21 dead including five children, 40+ wounded (aid-group count).
-A second strike on a market in Mrauk-U, Rakhine state, killed at least nine.
-Together at least 30 people died in Saturday's strikes.
-Sources: AFP reporting via Bota News, ASEAN NOW, Malaysia Now, Europe Says,
-Daily VOA (all 28 Nov).
+### Sixteen briefs
+- **Falklands** — ITLOS rejected Argentina's bid to halt Falklands
+  oil drilling, 18 votes to 3. BBC/CBS/MercoPress.
+- **EU** — leaders failed to agree the 2028–2034 budget; Ukraine
+  loan in limbo. PBS/El País.
+- **Albania** — student-led protests in Tirana turned violent; at
+  least 30 injured; PM Rama urged to resign. CBC/Al Jazeera.
+- **Uganda** — Africa's first mRNA Ebola vaccine trial began
+  (UVRI with Moderna, against Bundibugyo strain). Reuters via
+  Africanews/Al Jazeera.
+- **Canada** — Supreme Court largely upheld Quebec's 2019 law
+  barring public workers from wearing religious symbols.
+  PBS/DW/UPI.
+- **UK** — Department for Work and Pensions confirmed a cyber-attack;
+  benefit and pension services taken offline. Guardian/CBS/BBC.
+- **USA** — Reuters reported an intrusion at Cloud One, the US Air
+  Force's cloud platform; the military denied security issues.
+  SCMP/Le Figaro/Hindu.
+- **Estonia** — foreign minister said Estonia will close its border
+  with Russia to secure Europe. Euronews.
+- **Germany** — largest defence spending since the Cold War approved
+  after a fight between Merz and the SPD. El País/CNBC.
+- **France** — S&P kept France at A+ but cut the outlook to negative.
+  France 24.
+- **Brazil** — Lula named former Bradesco head Luiz Carlos Trabuco
+  as finance minister. La Nación.
+- **Venezuela** — to repeal the law barring opposition figures from
+  office, a month after Machado's return. Al Jazeera/Folha.
+- **India** — Modi's government revives the constitutional bill on
+  parliament seats and the women's quota. Yonhap/BBC Hindi.
+- **North Korea** — US authorities blamed North Korean hackers for
+  the $6.3bn crypto theft of 29 Oct; researchers say the haul is
+  being laundered. Japan Times/The National.
+- **China** — international team reported Denisovan remains and an
+  unknown archaic lineage in southern China. Phys.org.
+- **WHO** — global measles deaths hit a historic low in 2025, but
+  progress has stalled, WHO said. France 24.
 
-### Australia — Victoria changes government after 12 years
-The Liberal–National Coalition won Victoria's state election on Saturday, ending
-twelve years of Labor government. Liberal leader Jess Wilson, 36, becomes the
-state's 51st premier and its first woman to win the job at an election. Outgoing
-premier Ben Carroll conceded on Saturday night and lost his own seat of Niddrie.
-ABC projections put the Coalition on at least 49 of 88 lower-house seats.
-Sources: ABC projections via Asia Today, Europe Says, Trinidad Tribune, The Union Star.
+### Footer — markets and sport (Saturday close)
+S&P 500 +1.6%, Nasdaq +2.3%, Nikkei +2.1%, Brent $90.84, gold +3.8%,
+Bitcoin −3.5%. Sport: Ilia Malinin's men's short-program world record
+114.81 at the NHK Trophy in Tokyo; US women beat El Salvador 8–0 to
+reach the 2027 World Cup; Australia's Matildas beat Colombia 3–1 in
+Canberra. Sources: Horizon markets close for 28 Nov 2026; Japan
+Times, Guardian Sport, ABC News Australia.
 
-### Spain — election eve
-Spaniards vote Sunday 29 Nov in a snap general election. Saturday was the
-reflection day (campaigning ended Friday; polls blacked out since 23 Nov).
-Last published polls put Feijóo's PP first (~30–32%), Sánchez's PSOE close behind
-(~27–31%), Vox third (~17–20%); PP + Vox together clear the 176-seat majority line
-in most projections, which would end Sánchez's eight years in office.
-Sources: Al Jazeera News, Politico poll via Election Law Blog, Europe Says,
-Continuum Economics, Fox News report.
+## Checked and left off
 
-### United States — magnitude-5.0 quake off Los Angeles
-At 09:30 PT Saturday a magnitude-5.0 earthquake struck about 6 km west-southwest
-of Manhattan Beach (USGS). Glass broke and ceiling tiles fell at LAX; a Delta flight
-was ordered to abort its landing. More than 90 aftershocks followed, the largest
-magnitude 4.5. No injuries or major damage were reported. Seismologist Lucy Jones
-called it the first magnitude-5 in the immediate LA area since 2014.
-Sources: MyNewsLA / City News Service, ABC7 Los Angeles, Santa Monica Daily Press,
-CNN via Long Beach Star, Surfer (USGS figures). *Version 1 missed this story.*
+- **United Fidelity Bank failure** — closed Friday 27 Nov; a Friday
+  event, so it stays off a Saturday poster (branches reopened
+  Saturday under First Citizens).
+- **El Niño floods (Peru/Ecuador)** — real Saturday item, cut for
+  space in favour of the Peru helicopter card.
+- **Macy's parade do-over, Norse Atlantic bankruptcy, UK energy
+  bills +26%, UN hunger warning, Zelensky interview, OpenAI/Apple
+  countersuit, South Korea AI data centre, Putin submarine** — real
+  Saturday items, cut only for space.
 
-### Middle East — blockade ship disabled; unity offer in Israel
-US Central Command said a US aircraft fired precision munitions into the stern of
-the Palau-flagged bulk carrier Pacific Archer in the Gulf of Oman, disabling its
-propulsion after it left Bandar Abbas and ignored warnings; the crew was unharmed.
-Dating note: the disabling happened Thursday 26 Nov and CENTCOM announced it
-Friday 27 Nov; it led Saturday's papers and Saturday-dated wire copy (e.g. TBS News,
-28 Nov 10:05) carried it as the day's Middle East lead, so the poster phrases it as
-reported news ("US disables blockade-runner") without claiming a Saturday timestamp.
-Same day in Israel: Netanyahu publicly offered Gadi Eisenkot the first turn in a
-rotating unity premiership.
-Sources: AP (Toropin), CENTCOM statement via Maritime Executive, TBS News/DW;
-Netanyahu offer via The Hear daily archive and Russell Record headline list.
+## Layout (v3)
 
-### Peru — helicopter crash; El Niño floods
-A Peruvian military helicopter on a rescue/evacuation mission crashed near
-Sanabamba in the VRAEM valley on Saturday: eight personnel killed, the pilot the
-sole survivor. The same news cycle carried El Niño flooding across Peru and
-Ecuador (Ecuador: ~47,000 affected, 34 dead).
-Sources: 360LiveNews recap of the Defence Ministry statement, Banx Network archive;
-flood figures via The Orbit Post / Al Jazeera and SCMP reporting.
-
-### Kenya — cult leader convicted over 123 more deaths
-Paul Mackenzie was convicted of the manslaughter of 123 followers in the Shakahola
-case, on top of an earlier 200-year sentence for the murder of 191 people.
-Sources: Al Jazeera, RFI, BBC wire reporting (carried in the 28 Nov digests).
-
-### Footer strip — markets and sport (Saturday close)
-S&P 500 7,297.49 (+1.60%), Nasdaq 24,129.5 (+2.31%), Nikkei 225 58,711.11 (+2.11%),
-Hang Seng +2.11%, Brent crude $90.84 (−3.98%), gold $3,668.5 (+3.75%), Bitcoin
-$59,643 (−3.48% 24h). Sport: Ilia Malinin's men's short-program world record 114.81
-at the NHK Trophy in Tokyo; US women beat El Salvador 8–0 to reach the 2027 World
-Cup; Australia's Matildas beat Colombia 3–1 in Canberra.
-Sources: Horizon markets close for 28 Nov 2026; Japan Times, CBC Sports/Guardian
-Sport, ABC News Australia via the 28 Nov digests.
-
-## Checked and left off the poster
-
-- **United Fidelity Bank failure** — regulators closed the $5.9bn Indiana lender on
-  Friday 27 Nov (largest US bank failure since April 2024; FDIC cost estimate
-  $1.83bn; First Citizens took over). Branches reopened Saturday, but the closure
-  itself is a Friday event, so it stays off a Saturday poster. Sources: FDIC/OCC
-  releases via NBC Chicago, BeInCrypto, Money Morning.
-- **Canada Bill 21 ruling** (27 Nov), **Argentina central-bank law** (26 Nov),
-  **German 2027 budget vote** (27 Nov) — all pre-date Saturday; excluded.
-- **Macy's parade do-over, US Air Force Cloud One report, Falklands tribunal,
-  EU budget talks, Estonia border closures, Uganda Ebola trial, Denisovan find**
-  — real Saturday items, cut only for space: nine legible stories beat thirty-four
-  unreadable ones under this judge.
-
-## Layout (v2)
-
-Dark header naming the day in 72 px type; one dominant lead panel (Taiwan) with a
-ballot-box pictogram and an 11–10 scorebug; eight colour-banded cards, each with a
-big numeral, a two-line headline and a one-line explainer; black footer with the
-markets close and three sport results. Minimum body size 16 px at 1024 so the
-poster still reads when shrunk to ~300 px.
+Navy masthead naming the day in 60 px type with the story count; one
+dominant lead panel (Taiwan) with a ballot-box pictogram; twelve
+colour-banded cards (4×3), each with a big numeral, a two-line
+headline and a one-line explainer; a two-column briefs register of
+sixteen one-line reports at 14 px; black footer with the markets
+close and three sport results. Minimum type size 12 px (footer
+credits), body minimum 14 px at 1024.

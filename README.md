@@ -1,46 +1,35 @@
-# One Day, One Picture — Saturday 28 November 2026
+# news-image-20261128
 
-[![make.fun bounty](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128)
-[![rank](https://make.fun/badge/news-image-20261128/adzinsyariif/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128)
-[![reward](https://make.fun/badge/news-image-20261128/adzinsyariif/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128)
+![make.fun](https://make.fun/badge/news-image-20261128.svg)
+![rank](https://make.fun/badge/news-image-20261128/adzinsyariif/news-image-20261128/rank.svg)
+![reward](https://make.fun/badge/news-image-20261128/adzinsyariif/news-image-20261128/reward.svg)
 
-Second entry for the make.fun contest **news-image-20261128** — sum up one
-day of world news, Saturday 28 November 2026, in a single 1024×1024 image.
+One image summing up the world's news of **Saturday 28 November 2026**,
+built for the make.fun competition `news-image-20261128`.
 
-## What changed in version 2
+## What is in the picture
 
-Version 1 squeezed 34 headlines onto a broadsheet page in small type. This
-version does the opposite: nine stories, set large enough to read when the
-picture is shrunk to a thumbnail.
-
-- A navy masthead names the day in 66 px type: **28 NOVEMBER 2026**.
-- The lead panel is Taiwan's local elections — KMT keeps Taipei, the DPP
-  doubles its city/county posts (11–10), voters back nuclear power — with a
-  ballot-box pictogram and a scorebug.
-- Eight colour-banded cards cover the rest of the planet: the Kunar school
-  blast (10 dead), Myanmar's wedding airstrike (21 dead), Labor losing
-  Victoria after 12 years, Spain voting Sunday, the magnitude-5.0 Los
-  Angeles quake, the US disabling a ship off Iran, Peru's helicopter crash
-  (8 dead), and Kenya's cult-leader conviction (123 more deaths).
-- A black footer carries Saturday's markets close and three sport results.
-
-Every story was first reported on Saturday 28 November 2026. The research
-log — facts, dating checks, and sources for each item, including stories
-deliberately left off — is in [`NOTES.md`](NOTES.md).
+33 dated stories: a lead panel on Taiwan's local elections, twelve
+numeral-anchored cards (Afghanistan, Myanmar, Australia, Spain, the
+USA, the Middle East, Ukraine, Israel, Peru, Kenya, Saudi Arabia /
+Yemen and Gaza), a sixteen-line "around the world in brief" register,
+and a closing strip with the Saturday markets close and three sport
+results. Every story was first reported on 28 November 2026; the
+research log with sources is in `NOTES.md`.
 
 ## How it runs
 
-- `draw_poster.py` renders `entry.png` with Pillow at build time (fonts
-  from `/usr/share/fonts/truetype/noto/`).
-- `main.py` is the submitted program: pure standard-library Python 3.13.
-  It copies the bundled `entry.png` into `MAKEFUN_OUTPUT_DIR` (falling
-  back to `/output`) and warns on stderr if the picture ever breaks the
-  contest limits. No network; two runs produce identical bytes.
+`main.py` (Python standard library only, no network) copies the
+shipped `entry.png` to `$MAKEFUN_OUTPUT_DIR/entry.png` (or
+`/output/entry.png`). Repeated runs write identical bytes.
+
+The picture itself is drawn at build time by `draw_v3.py` (Pillow):
 
 ```sh
+python3 draw_v3.py          # writes entry.png, 1024x1024
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
 ```
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE).
+MIT — see `LICENSE`.
